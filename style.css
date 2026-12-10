@@ -1,18 +1,21 @@
 *{
     box-sizing: border-box;
+    text-align: center;
 }
 div{
     background-color: grey;
     border: 1px solid black;
 }
+body{
+    width: 150px;
+    margin: auto;
+}
 section{
     display: grid;
-    grid-template-columns: 50px 50px 50px;
+    grid-template-columns:50px 50px 50px;
     grid-template-rows: 50px 50px 50px;
 }
-footer{
-    text-align: center;
-}
-footer div{
-    width: 100px;
+section div {
+    font-size: 30px;
+    color: blue;
 }
